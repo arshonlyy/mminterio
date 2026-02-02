@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="'MM Interio - ' + ${title}">MM Interio</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <a class="navbar-brand" href="/">
+                    <span>MM</span> INTERIO
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/about">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/blogs">Blogs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PAGE HERO SECTION -->
+    <section class="hero-section" style="padding: 60px 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Our Premium Services</h1>
+                <p class="hero-subtitle">Comprehensive interior design solutions for every space</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">What We Offer</h2>
+            <p class="section-subtitle">Explore our range of professional interior design services</p>
+
+            <div class="row">
+                <!-- Service 1: Glass Partitions -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-window-maximize"></i>
+                        </div>
+                        <h4>Glass Partitions</h4>
+                        <p>Modern glass partition systems that maximize space and create elegant divisions while maintaining transparency and natural light flow. Perfect for offices and contemporary homes.</p>
+                    </div>
+                </div>
+
+                <!-- Service 2: Interior Decoration -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h4>Interior Decoration</h4>
+                        <p>Sophisticated decoration services that enhance the aesthetic appeal of your space. From furniture selection to color coordination, we create harmonious and beautiful interiors.</p>
+                    </div>
+                </div>
+
+                <!-- Service 3: Renovation -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h4>Renovation</h4>
+                        <p>Complete renovation solutions to transform dated spaces into modern, functional areas. Our expert team handles everything from planning to execution with minimal disruption.</p>
+                    </div>
+                </div>
+
+                <!-- Service 4: False Ceiling -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h4>False Ceiling</h4>
+                        <p>Custom false ceiling designs that add dimension and elegance to your space. Including options for integrated lighting, acoustic panels, and modern architectural designs.</p>
+                    </div>
+                </div>
+
+                <!-- Service 5: Painting -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-paint-roller"></i>
+                        </div>
+                        <h4>Painting</h4>
+                        <p>Professional painting services with premium quality paints and finishes. We offer interior and exterior painting with expert color consultation to suit your style preferences.</p>
+                    </div>
+                </div>
+
+                <!-- Service 6: Custom Design -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-pencil-ruler"></i>
+                        </div>
+                        <h4>Custom Design</h4>
+                        <p>Personalized design services tailored to your unique needs and preferences. Our designers create bespoke solutions that perfectly match your vision and lifestyle.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS SECTION -->
+    <section class="section-light">
+        <div class="container">
+            <h2 class="section-title">Our Service Process</h2>
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h4>Consultation</h4>
+                        <p>We start with a detailed consultation to understand your needs, budget, and design preferences.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h4>Design</h4>
+                        <p>Our designers create custom design concepts and 3D visualizations for your approval.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h4>Execution</h4>
+                        <p>Professional implementation with quality materials and skilled craftsmen managing every detail.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <h4>Completion</h4>
+                        <p>Final inspection and handover with comprehensive maintenance guidelines for your space.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section style="background: linear-gradient(135deg, var(--dark-grey), #3d3d3d); color: var(--white); padding: 60px 0; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; font-weight: 700; margin-bottom: 1.5rem;">Interested in Our Services?</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 2rem; color: rgba(255, 255, 255, 0.9);">
+                Get in touch with us today for a free consultation.
+            </p>
+            <a href="/contact" class="btn btn-primary-custom">Contact Us Now</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>MM Interio</h5>
+                    <p>Creating beautiful interiors that inspire and transform spaces. Your vision, our expertise.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/services">Services</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i> Near Axis Bank ATM, Wheelers Road, Frazer Town, Bangalore
+                    </p>
+                    <p>
+                        <i class="fas fa-phone"></i> <a href="tel:+919738834071">+91 97388 34071</a>
+                    </p>
+                    <p>
+                        <i class="fas fa-envelope"></i> <a href="mailto:info@mminterio.in">info@mminterio.in</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MM Interio. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

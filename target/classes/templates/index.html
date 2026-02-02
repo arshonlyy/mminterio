@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="'MM Interio - ' + ${title}">MM Interio</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <a class="navbar-brand" href="/">
+                    <span>MM</span> INTERIO
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/about">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/blogs">Blogs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Discover our expertise in creating Beautiful Interiors.</h1>
+                <p class="hero-subtitle">Get stylish interiors that make your space beautiful without spending too much.</p>
+                <p>Transform your home or office into a stunning space that reflects your personality and style. We specialize in creating elegant, functional interior designs that exceed your expectations.</p>
+                <div>
+                    <a href="/contact" class="btn btn-primary-custom me-3">Get In Touch</a>
+                    <a href="/services" class="btn btn-secondary-custom">Explore Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Our proven process ensures excellence at every step</p>
+            
+            <div class="row">
+                <!-- Step 1: Design -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h4>Design</h4>
+                        <p>We begin by understanding your vision, preferences, and budget. Our expert designers create personalized design concepts tailored to your unique style and requirements.</p>
+                    </div>
+                </div>
+
+                <!-- Step 2: Develop -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h4>Develop</h4>
+                        <p>Once approved, we proceed with meticulous planning and execution. Our skilled craftsmen bring your design to life with high-quality materials and professional installation.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3: Revision -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h4>Revision</h4>
+                        <p>We review every detail to ensure perfection. Your feedback is invaluable, and we make necessary adjustments to guarantee your complete satisfaction with the final design.</p>
+                    </div>
+                </div>
+
+                <!-- Step 4: Maintenance -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <h4>Maintenance</h4>
+                        <p>Our commitment doesn't end with installation. We provide ongoing maintenance and support to keep your interiors looking fresh and beautiful for years to come.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Explore some of our recent interior design transformations</p>
+            
+            <div class="row">
+                <!-- Project 1 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Modern Living Room</h4>
+                            <p class="project-type">Residential Design</p>
+                            <p>A contemporary living space with minimalist aesthetics and functional furniture arrangement creating the perfect balance between style and comfort.</p>
+                            <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Corporate Office Space</h4>
+                            <p class="project-type">Commercial Design</p>
+                            <p>A professional workspace designed to enhance productivity with modern decor, optimal lighting, and ergonomic furniture solutions for maximum efficiency.</p>
+                            <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Luxury Master Bedroom</h4>
+                            <p class="project-type">Residential Design</p>
+                            <p>An elegant bedroom sanctuary featuring luxurious finishes, premium bedding, ambient lighting, and sophisticated color schemes for ultimate relaxation.</p>
+                            <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Modern Kitchen Renovation</h4>
+                            <p class="project-type">Renovation</p>
+                            <p>A complete kitchen transformation with sleek cabinetry, modern appliances, functional layouts, and beautiful finishes creating a chef's dream space.</p>
+                            <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Retail Store Makeover</h4>
+                            <p class="project-type">Commercial Design</p>
+                            <p>An eye-catching retail environment with strategic product displays, attractive lighting, and inviting ambiance to enhance customer experience and sales.</p>
+                            <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Contemporary Home Theater</h4>
+                            <p class="project-type">Residential Design</p>
+                            <p>A state-of-the-art entertainment space with premium seating, acoustic treatments, professional lighting, and modern entertainment systems.</p>
+                            <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="/services" class="btn btn-primary-custom">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATISTICS SECTION -->
+    <section class="section-light">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="statistic-item">
+                        <h3 class="statistic-number">500+</h3>
+                        <p class="statistic-label">Projects Completed</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="statistic-item">
+                        <h3 class="statistic-number">10+</h3>
+                        <p class="statistic-label">Years Experience</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="statistic-item">
+                        <h3 class="statistic-number">1000+</h3>
+                        <p class="statistic-label">Satisfied Clients</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="statistic-item">
+                        <h3 class="statistic-number">50+</h3>
+                        <p class="statistic-label">Design Awards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US SECTION -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Why Choose MM Interio</h2>
+            <p class="section-subtitle">We bring expertise, creativity, and dedication to every project</p>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Award-Winning Designs</h4>
+                            <p>Our team has won numerous industry awards for innovative and creative interior design solutions that set new standards of excellence.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Expert Team</h4>
+                            <p>Our experienced designers and craftsmen bring years of expertise to deliver exceptional results that exceed your expectations every time.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Personalized Solutions</h4>
+                            <p>Each project is unique. We create custom solutions that reflect your personal style, preferences, and lifestyle requirements perfectly.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Timely Delivery</h4>
+                            <p>We respect your time and budget. All projects are completed on schedule with transparent communication throughout the entire process.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Sustainable Design</h4>
+                            <p>We use eco-friendly materials and sustainable practices to create beautiful interiors that are good for your home and the environment.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Customer Support</h4>
+                            <p>Our dedicated support team is available to assist you before, during, and after your project to ensure complete satisfaction.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENT TESTIMONIALS SECTION -->
+    <section class="section-light">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <p class="section-subtitle">What our satisfied clients have to say</p>
+            
+            <div class="row">
+                <!-- Testimonial 1 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"MM Interio transformed my home into a beautiful sanctuary. The team was professional, creative, and delivered exactly what I envisioned. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <h5>Priya Sharma</h5>
+                            <p>Home Owner, Bangalore</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Working with MM Interio for our office renovation was an amazing experience. They understood our needs perfectly and created a workspace that boosts productivity."</p>
+                        <div class="testimonial-author">
+                            <h5>Rajesh Kumar</h5>
+                            <p>Business Owner, Bangalore</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Exceptional service from start to finish. The team's attention to detail and commitment to quality is unmatched. My dream home is now a reality!"</p>
+                        <div class="testimonial-author">
+                            <h5>Anjali Gupta</h5>
+                            <p>Interior Enthusiast, Bangalore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES PREVIEW SECTION -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive interior design solutions for every need</p>
+            
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-window-maximize"></i>
+                        </div>
+                        <h4>Glass Partitions</h4>
+                        <p>Modern glass partition systems that maximize space and create elegant divisions while maintaining transparency and natural light flow.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h4>Interior Decoration</h4>
+                        <p>Sophisticated decoration services that enhance the aesthetic appeal of your space with furniture selection and color coordination expertise.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h4>Renovation</h4>
+                        <p>Complete renovation solutions to transform dated spaces into modern, functional areas with expert planning and execution.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h4>False Ceiling</h4>
+                        <p>Custom false ceiling designs that add dimension and elegance with integrated lighting and acoustic panel options.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-paint-roller"></i>
+                        </div>
+                        <h4>Painting</h4>
+                        <p>Professional painting services with premium quality paints and expert color consultation for your spaces.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-item">
+                        <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">
+                            <i class="fas fa-pencil-ruler"></i>
+                        </div>
+                        <h4>Custom Design</h4>
+                        <p>Personalized design services tailored to your unique needs, preferences, and lifestyle requirements.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="/services" class="btn btn-secondary-custom">Explore All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section style="background: linear-gradient(135deg, var(--dark-grey), #3d3d3d); color: var(--white); padding: 80px 0; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; font-weight: 700; margin-bottom: 1.5rem;">Ready to Transform Your Space?</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 2rem; color: rgba(255, 255, 255, 0.9); max-width: 600px; margin-left: auto; margin-right: auto;">
+                Let our expert team create the interior of your dreams. Contact us today for a free consultation and discover how we can elevate your space.
+            </p>
+            <div>
+                <a href="/contact" class="btn btn-primary-custom me-3">Start Your Project</a>
+                <a href="/services" class="btn btn-secondary-custom">View Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>MM Interio</h5>
+                    <p>Creating beautiful interiors that inspire and transform spaces. Your vision, our expertise.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/services">Services</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i> Near Axis Bank ATM, Wheelers Road, Frazer Town, Bangalore
+                    </p>
+                    <p>
+                        <i class="fas fa-phone"></i> <a href="tel:+919738834071">+91 97388 34071</a>
+                    </p>
+                    <p>
+                        <i class="fas fa-envelope"></i> <a href="mailto:info@mminterio.in">info@mminterio.in</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MM Interio. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
